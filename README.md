@@ -6,7 +6,6 @@ Portfólio pessoal desenvolvido com **React** e **Vite** para apresentar minha t
 
 🌐 **Deploy:** [https://portfolio-joao-pedro-alpha.vercel.app/](https://portfolio-joao-pedro-alpha.vercel.app/)
 
-💻 **Repositório:** [github.com/jpSantos06/portfolio_JoaoPedro](https://github.com/jpSantos06/portfolio_JoaoPedro)
 
 ## Capturas de tela
 
@@ -120,27 +119,13 @@ src/
 
 ## Reflexões
 
-### 1. Qual a importância de separar as páginas (pages) dos componentes reutilizáveis (components) e da lógica de API (services) em um projeto React que está crescendo?
+### 1. Qual a importância de separar páginas, componentes e serviços em um projeto React?
 
-Separar páginas, componentes reutilizáveis e serviços de API é fundamental para manter um projeto React organizado à medida que ele cresce. Essa divisão estabelece responsabilidades claras e reduz o acoplamento entre as partes da aplicação.
+Essa separação organiza o código por responsabilidades: **pages** cuidam das telas, **components** permitem reutilizar elementos e **services** centralizam as chamadas à API. Isso facilita a manutenção, evita repetição e torna o projeto mais fácil de expandir.
 
-A pasta **pages** reúne os componentes que representam as telas e rotas do sistema. Cada página organiza o conteúdo e o comportamento específicos daquele endereço, como a apresentação inicial, a listagem de projetos ou os detalhes de um repositório. Isso facilita entender o fluxo de navegação e localizar funcionalidades relacionadas a uma tela.
+### 2. Qual o impacto de ter um projeto documentado e publicado no portfólio? Por que o README é importante para recrutadores?
 
-A pasta **components** concentra elementos de interface que podem ser utilizados em várias páginas, como cabeçalho, rodapé, botões e cartões. A reutilização evita duplicação de código e ajuda a manter consistência visual e comportamental. Se o estilo de um botão precisar mudar, por exemplo, a alteração pode ser feita em um único componente e refletir em todos os lugares em que ele é utilizado.
-
-A pasta **services** isola a comunicação com serviços externos. Neste projeto, `api.js` centraliza as requisições HTTP à API do GitHub, o tratamento de respostas e os erros. Assim, as páginas não precisam conhecer os detalhes de URLs, cabeçalhos ou códigos de resposta. Se a API mudar, a manutenção fica concentrada nessa camada.
-
-Essa arquitetura também facilita testes, manutenção, colaboração entre desenvolvedores e evolução do sistema. Cada parte pode ser alterada com menor risco de afetar responsabilidades que não estão relacionadas. Em resumo, separar pages, components e services favorece legibilidade, reutilização, baixo acoplamento e escalabilidade, tornando o projeto mais simples de compreender e desenvolver ao longo do tempo.
-
-### 2. Qual o impacto de ter um projeto documentado e publicado no seu portfólio como desenvolvedor? Por que o README é a primeira coisa que um recrutador lê?
-
-Ter um projeto documentado e publicado no portfólio demonstra que o desenvolvedor consegue ir além de escrever código: também sabe organizar, finalizar, disponibilizar e apresentar uma aplicação. Um projeto acessível publicamente permite que outras pessoas conheçam o resultado, naveguem pela interface e avaliem na prática as habilidades utilizadas no desenvolvimento.
-
-A documentação é importante porque explica o propósito do projeto, as tecnologias escolhidas, suas funcionalidades e como executar a aplicação. Isso transmite organização, clareza e cuidado com a manutenção do software. Também facilita que outros desenvolvedores entendam o código e contribuam para sua evolução.
-
-O README costuma ser uma das primeiras coisas que um recrutador consulta porque funciona como a apresentação do repositório. Antes mesmo de analisar os arquivos, ele pode entender rapidamente o que foi desenvolvido, quais ferramentas foram utilizadas, como visualizar o resultado e quais problemas o projeto se propõe a resolver. Um README claro, completo e com imagens ajuda a criar uma boa primeira impressão e torna a avaliação do trabalho mais simples.
-
-Portanto, manter projetos publicados e bem documentados fortalece o portfólio profissional, dá visibilidade às competências técnicas e demonstra responsabilidade durante todo o ciclo de desenvolvimento de software.
+Um projeto publicado e documentado demonstra minhas habilidades e minha capacidade de concluir e apresentar uma aplicação. O README é importante porque resume o objetivo, as tecnologias e as instruções do projeto, ajudando o recrutador a entender e avaliar o trabalho rapidamente.
 
 ## API do GitHub
 
