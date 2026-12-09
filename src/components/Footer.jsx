@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -8,11 +8,9 @@ export default function Footer() {
           <p className="font-semibold text-slate-900 dark:text-white">João Pedro Santos Sousa</p>
           <p className="mt-1 text-sm text-slate-500">Engenharia da Computação · 2º período</p>
         </div>
-        <div className="flex items-center gap-4 text-slate-500">
-          <a href="https://github.com/jpSantos06" target="_blank" rel="noreferrer" aria-label="GitHub" className="transition hover:text-cyan-500"><Github size={19} /></a>
-          <a href="mailto:" aria-label="Enviar e-mail" className="transition hover:text-cyan-500"><Mail size={19} /></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="transition hover:text-cyan-500"><Linkedin size={19} /></a>
-        </div>
+        <a href="https://github.com/jpSantos06" target="_blank" rel="noreferrer" aria-label="GitHub" className="inline-flex w-fit items-center gap-2 text-sm text-slate-500 transition hover:text-cyan-500">
+          <Github size={19} /> GitHub
+        </a>
         <p className="text-xs text-slate-500">© {new Date().getFullYear()} · Desenvolvido com React e Tailwind CSS.</p>
       </div>
     </footer>
