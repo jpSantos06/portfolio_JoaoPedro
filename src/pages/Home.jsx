@@ -17,11 +17,10 @@ export default function Home() {
             <span className="h-2 w-2 rounded-full bg-cyan-400" /> Estudante de Engenharia da Computação · 2º período
           </p>
           <h1 className="text-4xl font-bold leading-tight tracking-tight text-slate-950 dark:text-white sm:text-6xl">
-            Olá, eu sou <span className="text-cyan-500">João Pedro</span>.
-            <br />Transformando curiosidade em tecnologia.
+            Olá, sou <span className="text-cyan-500">João Pedro</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-400">
-            Sou João Pedro Santos Sousa, estudante de Engenharia da Computação e entusiasta do desenvolvimento de software. Estou construindo minha trajetória na programação, explorando tecnologias e transformando aprendizado em projetos práticos.
+            Sou João Pedro Santos Sousa, estudante de Engenharia da Computação. Estou construindo minha trajetória na programação, explorando tecnologias e transformando aprendizado em projetos práticos.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button to="/projetos">Conheça meus projetos <ArrowRight size={17} /></Button>
