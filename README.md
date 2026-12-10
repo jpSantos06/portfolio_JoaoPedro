@@ -13,7 +13,7 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 ### Versão desktop
 
-<img width="1902" height="873" alt="page_inicial" src="https://github.com/user-attachments/assets/76f42a09-ace1-46fa-9918-9a8d35d0cd3c" />
+<img width="1346" height="599" alt="page_inicial_att" src="https://github.com/user-attachments/assets/1422e9e5-6f57-476a-9f11-243aa5aba8cb" />
 
 <img width="1902" height="875" alt="page_projetos" src="https://github.com/user-attachments/assets/cc1030a2-ca9e-43fc-b8e0-c5c100702ea7" />
 
