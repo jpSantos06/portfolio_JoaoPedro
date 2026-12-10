@@ -18,6 +18,8 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 <img width="1902" height="875" alt="page_projetos" src="https://github.com/user-attachments/assets/cc1030a2-ca9e-43fc-b8e0-c5c100702ea7" />
 
+<img width="1897" height="876" alt="page_stacks" src="https://github.com/user-attachments/assets/a330b9e7-c21f-4f03-9c71-25972475b7cd" />
+
 ### Versão mobile
 
 <!-- Coloque a captura de tela mobile em docs/screenshots/mobile.png -->
