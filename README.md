@@ -13,7 +13,6 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 ### Versão desktop
 
-<!-- Coloque a captura de tela desktop em docs/screenshots/desktop.png -->
 <img width="1902" height="873" alt="page_inicial" src="https://github.com/user-attachments/assets/76f42a09-ace1-46fa-9918-9a8d35d0cd3c" />
 
 <img width="1902" height="875" alt="page_projetos" src="https://github.com/user-attachments/assets/cc1030a2-ca9e-43fc-b8e0-c5c100702ea7" />
@@ -22,8 +21,7 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 ### Versão mobile
 
-<!-- Coloque a captura de tela mobile em docs/screenshots/mobile.png -->
-![Portfólio — versão mobile](./docs/screenshots/mobile.png)
+<img width="720" height="1358" alt="page_inicial_mobile" src="https://github.com/user-attachments/assets/f997f151-b63f-477a-884d-1d88e24d1386" />
 
 ## Funcionalidades
 
