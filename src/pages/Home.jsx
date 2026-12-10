@@ -27,12 +27,12 @@ export default function Home() {
             <Button href="https://github.com/jpSantos06" variant="secondary" target="_blank" rel="noreferrer"><Github size={17} /> GitHub</Button>
           </div>
         </div>
-        <div className="mx-auto flex aspect-square w-full max-w-sm items-center justify-center rounded-[2rem] border-2 border-dashed border-slate-300 bg-slate-100/70 p-8 text-center dark:border-slate-700 dark:bg-slate-900/40">
-          <div>
-            <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-500/10 text-cyan-500"><Github size={30} /></div>
-            <p className="font-medium text-slate-500 dark:text-slate-400">Espaço reservado para foto</p>
-            <p className="mt-2 text-xs text-slate-400">Adicione sua imagem futuramente</p>
-          </div>
+        <div className="mx-auto aspect-[3/4] w-full max-w-sm overflow-hidden rounded-[2rem] border border-slate-300 dark:border-slate-700">
+          <img
+            src="/foto-perfil.jpeg.jpeg"
+            alt="Foto de perfil de João Pedro"
+            className="h-full w-full object-cover"
+          />
         </div>
       </section>
       <section>
