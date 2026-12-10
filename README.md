@@ -14,7 +14,7 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 ### Versão desktop
 
 <!-- Coloque a captura de tela desktop em docs/screenshots/desktop.png -->
-![Portfólio — versão desktop](./docs/screenshots/desktop.png)
+<img width="1902" height="873" alt="page_inicial" src="https://github.com/user-attachments/assets/76f42a09-ace1-46fa-9918-9a8d35d0cd3c" />
 
 ### Versão mobile
 
