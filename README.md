@@ -23,6 +23,10 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 <img width="720" height="1358" alt="page_inicial_mobile" src="https://github.com/user-attachments/assets/f997f151-b63f-477a-884d-1d88e24d1386" />
 
+<img width="720" height="1352" alt="page_projetos_mobile" src="https://github.com/user-attachments/assets/e935e4fb-65d8-43a0-8a93-7628acaee0e5" />
+
+<img width="720" height="1353" alt="page_stacks_mobile" src="https://github.com/user-attachments/assets/fb828997-0cc3-48a9-a9f4-c812cfdc11bc" />
+
 ## Funcionalidades
 
 - Página inicial com apresentação pessoal.
