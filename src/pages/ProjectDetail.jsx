@@ -51,9 +51,9 @@ export default function ProjectDetail() {
 
   return (
     <div className="mx-auto max-w-3xl">
-      <Link to="/projetos" className="font-medium text-cyan-600 hover:underline dark:text-cyan-400">← Todos os projetos</Link>
+      <Link to="/projetos" className="font-medium text-copper-600 hover:underline dark:text-copper-400">← Todos os projetos</Link>
       <Card className="mt-6">
-        <p className="text-sm font-semibold tracking-[0.18em] text-cyan-600 dark:text-cyan-400">REPOSITÓRIO GITHUB</p>
+        <p className="text-sm font-semibold tracking-[0.18em] text-copper-600 dark:text-copper-400">REPOSITÓRIO GITHUB</p>
         <h1 className="mt-3 break-words text-3xl font-bold">{repo.name}</h1>
         <p className="mt-4 leading-7 text-slate-600 dark:text-slate-400">{repo.description || "Este repositório não possui descrição cadastrada."}</p>
         <div className="mt-8 grid gap-6 border-t border-slate-200 pt-6 sm:grid-cols-2 dark:border-slate-800">
