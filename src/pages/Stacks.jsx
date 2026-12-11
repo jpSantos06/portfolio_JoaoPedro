@@ -16,7 +16,7 @@ const stacks = [
 export default function Stacks() {
   return (
     <section>
-      <p className="text-sm font-semibold tracking-[0.2em] text-cyan-600 dark:text-cyan-400">TECNOLOGIAS</p>
+      <p className="text-sm font-semibold tracking-[0.2em] text-copper-600 dark:text-copper-400">TECNOLOGIAS</p>
       <h1 className="mt-2 text-4xl font-bold tracking-tight">Stacks e habilidades</h1>
       <p className="mt-3 max-w-2xl text-slate-600 dark:text-slate-400">Ferramentas e tecnologias que fazem parte dos meus estudos e projetos. Estou em constante evolução e ampliando meus conhecimentos.</p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
