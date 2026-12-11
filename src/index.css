@@ -24,11 +24,11 @@ a {
 }
 
 ::selection {
-  color: #ecfeff;
-  background: rgba(6, 182, 212, 0.35);
+  color: #fff7ed;
+  background: rgba(183, 101, 50, 0.35);
 }
 
 :focus-visible {
-  outline: 2px solid #06b6d4;
+  outline: 2px solid #B76532;
   outline-offset: 3px;
 }
