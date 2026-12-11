@@ -21,10 +21,10 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 ### Versão mobile
 
-<img width="720" height="1356" alt="page_inicial_mobile" src="https://github.com/user-attachments/assets/8cd53469-9393-4c17-b573-4105473a72d9" />
-
 <img width="720" height="1352" alt="page_projetos_mobile" src="https://github.com/user-attachments/assets/aa1e94e0-aa98-4e28-8468-a6465da5ba4b" />
 
+<img width="720" height="1356" alt="page_inicial_mobile" src="https://github.com/user-attachments/assets/8cd53469-9393-4c17-b573-4105473a72d9" />
+   
 <img width="720" height="1346" alt="page_stacks_mobile" src="https://github.com/user-attachments/assets/95df28aa-8d65-4356-a85a-f902469d8235" />
 
 ## Funcionalidades
