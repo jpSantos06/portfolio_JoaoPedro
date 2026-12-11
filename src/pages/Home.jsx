@@ -13,11 +13,11 @@ export default function Home() {
     <div className="space-y-20">
       <section className="grid items-center gap-12 lg:grid-cols-[1.25fr_0.75fr]">
         <div>
-          <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-2 text-sm font-medium text-cyan-600 dark:text-cyan-300">
-            <span className="h-2 w-2 rounded-full bg-cyan-400" /> Estudante de Engenharia da Computação · 2º período
+          <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-copper-500/30 bg-copper-500/10 px-4 py-2 text-sm font-medium text-copper-600 dark:text-copper-300">
+            <span className="h-2 w-2 rounded-full bg-copper-400" /> Estudante de Engenharia da Computação · 2º período
           </p>
           <h1 className="text-4xl font-bold leading-tight tracking-tight text-slate-950 dark:text-white sm:text-6xl">
-            Olá, sou <span className="text-cyan-500">João Pedro</span>.
+            Olá, sou <span className="text-copper-500">João Pedro</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-400">
             Sou João Pedro Santos Sousa, estudante de Engenharia da Computação. Estou construindo minha trajetória na programação, explorando tecnologias e transformando aprendizado em projetos práticos.
@@ -37,13 +37,13 @@ export default function Home() {
       </section>
       <section>
         <div className="mb-8">
-          <p className="text-sm font-semibold tracking-[0.2em] text-cyan-600 dark:text-cyan-400">UM POUCO SOBRE MIM</p>
+          <p className="text-sm font-semibold tracking-[0.2em] text-copper-600 dark:text-copper-400">UM POUCO SOBRE MIM</p>
           <h2 className="mt-2 text-3xl font-bold text-slate-950 dark:text-white">Interesse em aprender e construir</h2>
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           {highlights.map(({ icon: Icon, title, text }) => (
             <Card key={title}>
-              <div className="mb-5 inline-flex rounded-xl bg-cyan-500/10 p-3 text-cyan-600 dark:text-cyan-400"><Icon size={23} /></div>
+              <div className="mb-5 inline-flex rounded-xl bg-copper-500/10 p-3 text-copper-600 dark:text-copper-400"><Icon size={23} /></div>
               <h3 className="text-lg font-semibold">{title}</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">{text}</p>
             </Card>
