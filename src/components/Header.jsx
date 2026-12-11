@@ -10,7 +10,7 @@ const navItems = [
 ];
 
 const navClass = ({ isActive }) =>
-  `text-sm font-medium transition hover:text-cyan-400 ${isActive ? "text-cyan-400" : "text-slate-600 dark:text-slate-300"}`;
+  `text-sm font-medium transition hover:text-copper-400 ${isActive ? "text-copper-400" : "text-slate-600 dark:text-slate-300"}`;
 
 export default function Header() {
   const { theme, toggleTheme } = useTheme();
@@ -20,7 +20,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-midnight/85">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
         <Link to="/" className="flex items-center gap-2 font-bold tracking-tight text-slate-900 dark:text-white" onClick={() => setMenuOpen(false)}>
-          <span className="rounded-lg bg-cyan-400/10 p-2 text-cyan-500"><Code2 size={20} /></span>
+          <span className="rounded-lg bg-copper-400/10 p-2 text-copper-500"><Code2 size={20} /></span>
           João Pedro
         </Link>
 
@@ -29,7 +29,7 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <button onClick={toggleTheme} type="button" aria-label={theme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"} className="rounded-xl border border-slate-200 p-2 text-slate-700 transition hover:border-cyan-400 dark:border-slate-700 dark:text-slate-200">
+          <button onClick={toggleTheme} type="button" aria-label={theme === "dark" ? "Ativar tema claro" : "Ativar tema escuro"} className="rounded-xl border border-slate-200 p-2 text-slate-700 transition hover:border-copper-400 dark:border-slate-700 dark:text-slate-200">
             {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
           <button type="button" className="rounded-xl border border-slate-200 p-2 text-slate-700 dark:border-slate-700 dark:text-slate-200 sm:hidden" aria-label={menuOpen ? "Fechar menu" : "Abrir menu"} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>
