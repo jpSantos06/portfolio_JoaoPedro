@@ -5,11 +5,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        midnight: "#0a0f1c",
-        electric: "#06b6d4",
+        midnight: "#111111",
+        copper: {
+          300: "#E69A61",
+          400: "#D7834D",
+          500: "#B76532",
+          600: "#99502A",
+        },
       },
       boxShadow: {
-        glow: "0 0 35px rgba(6, 182, 212, 0.12)",
+        glow: "0 0 35px rgba(183, 101, 50, 0.16)",
       },
     },
   },
