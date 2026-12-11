@@ -21,7 +21,7 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
         <Link to="/" className="flex items-center gap-2 font-bold tracking-tight text-slate-900 dark:text-white" onClick={() => setMenuOpen(false)}>
           <span className="rounded-lg bg-cyan-400/10 p-2 text-cyan-500"><Code2 size={20} /></span>
-          João Pedro<span className="text-cyan-500">.</span>
+          João Pedro
         </Link>
 
         <nav className="hidden items-center gap-8 sm:flex" aria-label="Navegação principal">
