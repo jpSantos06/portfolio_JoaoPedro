@@ -13,19 +13,19 @@ As imagens abaixo mostram a interface do portfólio em diferentes tamanhos de te
 
 ### Versão desktop
 
-<img width="1346" height="599" alt="page_inicial_att" src="https://github.com/user-attachments/assets/1422e9e5-6f57-476a-9f11-243aa5aba8cb" />
+<img width="1343" height="593" alt="page_inicial" src="https://github.com/user-attachments/assets/08b1f364-f003-4749-9913-c928162097b4" />
 
-<img width="1902" height="875" alt="page_projetos" src="https://github.com/user-attachments/assets/cc1030a2-ca9e-43fc-b8e0-c5c100702ea7" />
+<img width="1348" height="598" alt="page_projetos" src="https://github.com/user-attachments/assets/9a4199c8-6ba5-44fe-862a-c2eb7e39cc20" />
 
-<img width="1345" height="597" alt="page_stacks_att" src="https://github.com/user-attachments/assets/385a8077-df8a-45dc-aa93-de0a0fb3adc3" />
+<img width="1342" height="596" alt="page_stacks" src="https://github.com/user-attachments/assets/4634ddee-9169-45c4-a0e2-c822bae865c9" />
 
 ### Versão mobile
 
-<img width="720" height="1358" alt="page_inicial_mobile" src="https://github.com/user-attachments/assets/f997f151-b63f-477a-884d-1d88e24d1386" />
+<img width="720" height="1356" alt="page_inicial_mobile" src="https://github.com/user-attachments/assets/8cd53469-9393-4c17-b573-4105473a72d9" />
 
-<img width="720" height="1352" alt="page_projetos_mobile" src="https://github.com/user-attachments/assets/e935e4fb-65d8-43a0-8a93-7628acaee0e5" />
+<img width="720" height="1352" alt="page_projetos_mobile" src="https://github.com/user-attachments/assets/aa1e94e0-aa98-4e28-8468-a6465da5ba4b" />
 
-<img width="720" height="1353" alt="page_stacks_mobile" src="https://github.com/user-attachments/assets/fb828997-0cc3-48a9-a9f4-c812cfdc11bc" />
+<img width="720" height="1346" alt="page_stacks_mobile" src="https://github.com/user-attachments/assets/95df28aa-8d65-4356-a85a-f902469d8235" />
 
 ## Funcionalidades
 
