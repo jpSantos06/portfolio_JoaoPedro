@@ -7,6 +7,7 @@ const navItems = [
   { to: "/", label: "Início", end: true },
   { to: "/projetos", label: "Projetos" },
   { to: "/stacks", label: "Stacks" },
+  { to: "/contato", label: "Contato" },
 ];
 
 const navClass = ({ isActive }) =>
