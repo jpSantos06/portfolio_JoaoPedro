@@ -13,8 +13,8 @@ export default function Home() {
     <div className="space-y-16">
       <section className="grid items-center gap-10 lg:grid-cols-[1.25fr_0.75fr]">
         <div>
-          <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-copper-500/30 bg-copper-500/10 px-4 py-2 text-sm font-medium text-copper-600 dark:text-copper-300">
-            <span className="h-2 w-2 rounded-full bg-copper-400" /> Estudante de Engenharia da Computação · 2º período
+          <p className="mb-6 text-sm font-medium text-copper-600 dark:text-copper-300">
+            Estudante de Engenharia da Computação · 2º período
           </p>
           <h1 className="text-4xl font-bold leading-tight tracking-tight text-slate-950 dark:text-white sm:text-6xl">
             Olá, sou <span className="text-copper-500">João Pedro</span>.
